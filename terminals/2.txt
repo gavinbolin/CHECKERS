@@ -1,0 +1,7 @@
+---
+pid: 25100
+cwd: "C:\Users\gavin\...PROJECT\CHECKERS"
+command: "Start-Sleep -Seconds 20"
+started_at: 2026-07-12T05:53:26.790Z
+running_for_ms: 45005    
+---

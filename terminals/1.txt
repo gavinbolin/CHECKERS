@@ -1,0 +1,28 @@
+---
+pid: 28528
+cwd: "C:\Users\gavin\...PROJECT\CHECKERS"
+command: "Set-Location \"C:\\Users\\gavin\\...PROJECT\\CHECKERS\"; py -3.14 -m unittest discover -s tests -q 2>&1"
+started_at: 2026-07-12T05:53:08.830Z
+running_for_ms: 64998    
+---
+Player 1: ab[depth=2] wins! (captured all pieces)
+Game over!
+Player 1: mcts[iters=30,rollout=6] wins! (captured all pieces)
+Game over!
+Player 2: random wins! (captured all pieces)
+Game over!
+Player 1: random wins! (captured all pieces)
+Game over!
+Player 2: random wins! (opponent has no moves)
+Game over!
+Player 2: r2 wins! (resign)
+Game over!
+py : ----------------------------------------------------------------------
+At line:1 char:52
++ ... \...PROJECT\CHECKERS"; py -3.14 -m unittest discover -s tests -q 2>&1
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (---------------...---------------:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Ran 49 tests in 16.493s
+OK

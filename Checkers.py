@@ -7,6 +7,7 @@
 # TODO
 # - ability to cancel selection of piece if it doesnt have any moves
 # - track and update queen pieces
+# - if there are only queens left allow perc to still search
 
 import argparse
 import multiprocessing as mp
